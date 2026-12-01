@@ -1,0 +1,47 @@
+
+# Preentrega 7 - Blog Django
+
+**Autora:** Paz Lindon
+
+## Descripcion
+Proyecto base de un blog web desarrollado con Python y Django.
+
+## Estructura
+- blog_project: configuracion principal de Django.
+- posts: aplicacion del blog.
+- manage.py: archivo para ejecutar el proyecto.
+- requirements.txt: dependencias necesarias.
+- .gitignore: archivos que no se suben a GitHub.
+
+## Instalacion
+
+1. Clonar el repositorio:
+
+git clone URL_DEL_REPOSITORIO
+
+2. Entrar a la carpeta del proyecto:
+
+cd NOMBRE_DEL_REPOSITORIO
+
+3. Crear el entorno virtual:
+
+python3 -m venv venv
+
+4. Activar el entorno virtual en Mac:
+
+source venv/bin/activate
+
+5. Instalar las dependencias:
+
+pip install -r requirements.txt
+
+6. Ejecutar el servidor:
+
+python manage.py runserver
+
+7. Abrir en el navegador:
+
+http://127.0.0.1:8000/
+
+## Aplicacion principal
+La aplicacion posts sera utilizada para administrar las publicaciones del blog.
