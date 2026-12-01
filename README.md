@@ -17,11 +17,11 @@ Proyecto base de un blog web desarrollado con Python y Django.
 
 1. Clonar el repositorio:
 
-git clone URL_DEL_REPOSITORIO
+git clone https://github.com/mariapazlindon-hash/preentrega-7-blog-django
 
 2. Entrar a la carpeta del proyecto:
 
-cd NOMBRE_DEL_REPOSITORIO
+cd preentrega-7-blog-django
 
 3. Crear el entorno virtual:
 
