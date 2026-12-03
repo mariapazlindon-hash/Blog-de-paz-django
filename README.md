@@ -1,4 +1,4 @@
-
+Preentrega 8 - Blog de Paz.
 Blog Django
 ## Cambios de la Preentrega 8
 
