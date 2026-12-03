@@ -24,7 +24,8 @@ Proyecto base de un blog web desarrollado con Python y Django.
 
 1. Clonar el repositorio:
 
-git clone https://github.com/mariapazlindon-hash/preentrega-7-blog-django
+git clone https://github.com/mariapazlindon-hash/Blog-de-paz-django.git
+cd Blog-de-paz-django
 
 2. Entrar a la carpeta del proyecto:
 
