@@ -1,5 +1,12 @@
 
-# Preentrega 7 - Blog Django
+Blog Django
+## Cambios de la Preentrega 8
+
+Se agregaron dos paginas web: Inicio y Acerca de.
+
+El proyecto utiliza templates HTML, vistas de Django, rutas y estilos CSS.
+
+El diseño tiene fondo blanco, tonos rosa claro y botones rosas para navegar entre las paginas.
 
 **Autora:** Paz Lindon
 
