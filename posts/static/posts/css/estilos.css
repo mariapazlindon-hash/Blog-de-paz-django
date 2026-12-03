@@ -1,0 +1,41 @@
+
+/* Estilos del Blog de Paz */
+
+body {
+    background-color: white;
+    font-family: Arial, sans-serif;
+    color: #65545C;
+    margin: 0;
+}
+
+/* Encabezado */
+header {
+    background-color: #FFF5F9;
+    padding: 25px;
+    text-align: center;
+}
+
+h1, h2 {
+    color: #C95D87;
+}
+
+/* Botones del menu */
+nav a {
+    background-color: #E98BAE;
+    color: white;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 10px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: #C95D87;
+}
+
+/* Contenido */
+main {
+    padding: 40px;
+    text-align: center;
+}
