@@ -1,5 +1,25 @@
+## Preentrega 9 - Modelos y Admin
+
+En esta entrega se agrego el modelo Post para guardar publicaciones en una base de datos SQLite.
+El modelo tiene titulo, contenido, autor, fecha de creacion y estado.
+
+### Como utilizar el administrador
+
+1. Instalar las dependencias con `pip install -r requirements.txt`.
+2. Ejecutar `python manage.py migrate`.
+3. Crear un superusuario con `python manage.py createsuperuser`.
+4. Iniciar el servidor con `python manage.py runserver`.
+5. Entrar a `http://127.0.0.1:8000/admin/`.
+6. Iniciar sesion y agregar publicaciones desde la seccion Posts.
+
+### Publicaciones
+
+Las publicaciones se guardan en la base de datos y se administran desde Django Admin.
+La pagina `/publicaciones/` muestra solamente los posts con estado Publicado, utilizando el ORM de Django.
+
 Preentrega 8 - Blog de Paz.
 Blog Django
+
 ## Cambios de la Preentrega 8
 
 Se agregaron dos paginas web: Inicio y Acerca de.
