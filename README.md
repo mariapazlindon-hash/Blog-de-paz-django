@@ -49,7 +49,7 @@ cd Blog-de-paz-django
 
 2. Entrar a la carpeta del proyecto:
 
-cd preentrega-7-blog-django
+cd Blog-de-paz-django
 
 3. Crear el entorno virtual:
 
