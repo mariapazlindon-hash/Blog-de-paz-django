@@ -1,0 +1,23 @@
+
+{% extends 'posts/base.html' %}
+
+{% block content %}
+
+<h2>Mis publicaciones</h2>
+
+{% for post in posts %}
+
+    <h3>{{ post.titulo }}</h3>
+    <p>{{ post.contenido }}</p>
+    <p>Autor: {{ post.autor }}</p>
+    <p>Fecha: {{ post.fecha_creacion }}</p>
+
+    <hr>
+
+{% empty %}
+
+    <p>Todavia no hay publicaciones.</p>
+
+{% endfor %}
+
+{% endblock %}
