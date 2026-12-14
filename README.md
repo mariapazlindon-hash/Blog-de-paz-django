@@ -1,3 +1,62 @@
+
+## Preentrega 10 - CRUD e imágenes
+
+En esta preentrega agregué nuevas funciones a mi Blog de Paz.
+
+### Funcionalidades
+
+- Crear publicaciones.
+- Ver el detalle de cada publicación.
+- Editar publicaciones existentes.
+- Eliminar publicaciones con confirmación.
+- Subir imágenes a las publicaciones.
+- Crear publicaciones sin imagen.
+
+### Tecnologías utilizadas
+
+- Python
+- Django
+- HTML
+- CSS
+- SQLite
+- Pillow
+
+### Formularios
+
+Utilicé ModelForm de Django para crear y editar publicaciones.
+
+Los formularios permiten ingresar:
+- Título
+- Contenido
+- Autor
+- Estado
+- Imagen
+
+### Imágenes
+
+Las imágenes se guardan en la carpeta media/posts/.
+
+Configuré MEDIA_URL y MEDIA_ROOT para que Django pueda mostrarlas durante el desarrollo.
+
+### Cómo ejecutar el proyecto
+
+1. Activar el entorno virtual.
+2. Instalar las dependencias:
+
+   python -m pip install -r requirements.txt
+
+3. Aplicar las migraciones:
+
+   python manage.py migrate
+
+4. Iniciar el servidor:
+
+   python manage.py runserver
+
+5. Abrir en el navegador:
+
+   http://127.0.0.1:8000/
+
 ## Preentrega 9 - Modelos y Admin
 
 En esta entrega se agrego el modelo Post para guardar publicaciones en una base de datos SQLite.
