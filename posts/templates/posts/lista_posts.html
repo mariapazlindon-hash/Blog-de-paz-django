@@ -5,18 +5,35 @@
 
 <h2>Mis publicaciones</h2>
 
+<p>
+    <a href="{% url 'crear_post' %}">Crear nueva publicación</a>
+</p>
+
 {% for post in posts %}
 
-    <h3>{{ post.titulo }}</h3>
-    <p>{{ post.contenido }}</p>
-    <p>Autor: {{ post.autor }}</p>
-    <p>Fecha: {{ post.fecha_creacion }}</p>
+    <div>
+        <h3>{{ post.titulo }}</h3>
+
+        <p>{{ post.contenido }}</p>
+
+        <p>Autor: {{ post.autor }}</p>
+
+        <p>Fecha: {{ post.fecha_creacion }}</p>
+
+        {% if post.imagen %}
+            <img src="{{ post.imagen.url }}" alt="{{ post.titulo }}" width="300">
+        {% endif %}
+
+        <p>
+            <a href="{% url 'detalle_post' post.id %}">Ver publicación</a>
+        </p>
+    </div>
 
     <hr>
 
 {% empty %}
 
-    <p>Todavia no hay publicaciones.</p>
+    <p>Todavía no hay publicaciones disponibles.</p>
 
 {% endfor %}
 

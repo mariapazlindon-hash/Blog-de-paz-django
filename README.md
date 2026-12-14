@@ -4,88 +4,28 @@
 En esta preentrega agregué nuevas funciones a mi Blog de Paz.
 
 ### Funcionalidades
-
-- Crear publicaciones.
-- Ver el detalle de cada publicación.
+- Crear publicaciones con o sin imagen.
+- Ver el detalle de las publicaciones.
 - Editar publicaciones existentes.
 - Eliminar publicaciones con confirmación.
-- Subir imágenes a las publicaciones.
-- Crear publicaciones sin imagen.
+- Subir y mostrar imágenes.
 
 ### Tecnologías utilizadas
-
-- Python
-- Django
-- HTML
-- CSS
-- SQLite
-- Pillow
+Python, Django, HTML, CSS, SQLite y Pillow.
 
 ### Formularios
-
 Utilicé ModelForm de Django para crear y editar publicaciones.
 
-Los formularios permiten ingresar:
-- Título
-- Contenido
-- Autor
-- Estado
-- Imagen
-
 ### Imágenes
-
-Las imágenes se guardan en la carpeta media/posts/.
-
-Configuré MEDIA_URL y MEDIA_ROOT para que Django pueda mostrarlas durante el desarrollo.
+Configuré MEDIA_URL y MEDIA_ROOT para guardar las imágenes en media/posts/.
 
 ### Cómo ejecutar el proyecto
+1. Instalar las dependencias: `python -m pip install -r requirements.txt`
+2. Aplicar las migraciones: `python manage.py migrate`
+3. Iniciar el servidor: `python manage.py runserver`
+4. Abrir http://127.0.0.1:8000/
 
-1. Activar el entorno virtual.
-2. Instalar las dependencias:
-
-   python -m pip install -r requirements.txt
-
-3. Aplicar las migraciones:
-
-   python manage.py migrate
-
-4. Iniciar el servidor:
-
-   python manage.py runserver
-
-5. Abrir en el navegador:
-
-   http://127.0.0.1:8000/
-
-## Preentrega 9 - Modelos y Admin
-
-En esta entrega se agrego el modelo Post para guardar publicaciones en una base de datos SQLite.
-El modelo tiene titulo, contenido, autor, fecha de creacion y estado.
-
-### Como utilizar el administrador
-
-1. Instalar las dependencias con `pip install -r requirements.txt`.
-2. Ejecutar `python manage.py migrate`.
-3. Crear un superusuario con `python manage.py createsuperuser`.
-4. Iniciar el servidor con `python manage.py runserver`.
-5. Entrar a `http://127.0.0.1:8000/admin/`.
-6. Iniciar sesion y agregar publicaciones desde la seccion Posts.
-
-### Publicaciones
-
-Las publicaciones se guardan en la base de datos y se administran desde Django Admin.
-La pagina `/publicaciones/` muestra solamente los posts con estado Publicado, utilizando el ORM de Django.
-
-Preentrega 8 - Blog de Paz.
-Blog Django
-
-## Cambios de la Preentrega 8
-
-Se agregaron dos paginas web: Inicio y Acerca de.
-
-El proyecto utiliza templates HTML, vistas de Django, rutas y estilos CSS.
-
-El diseño tiene fondo blanco, tonos rosa claro y botones rosas para navegar entre las paginas.
+# Preentrega 7 - Blog Django
 
 **Autora:** Paz Lindon
 
@@ -103,11 +43,11 @@ Proyecto base de un blog web desarrollado con Python y Django.
 
 1. Clonar el repositorio:
 
-git clone https://github.com/mariapazlindon-hash/Blog-de-paz-django.git
+git clone https://github.com/mariapazlindon-hash/preentrega-7-blog-django
 
 2. Entrar a la carpeta del proyecto:
 
-cd Blog-de-paz-django
+cd preentrega-7-blog-django
 
 3. Crear el entorno virtual:
 
