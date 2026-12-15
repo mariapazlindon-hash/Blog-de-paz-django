@@ -1,29 +1,53 @@
 
-## Preentrega 10 - CRUD e imágenes
+## Preentrega 11 - Autenticación y perfiles
 
-En esta preentrega agregué nuevas funciones a mi Blog de Paz.
+En esta preentrega agregué un sistema de usuarios a mi Blog de Paz.
 
 ### Funcionalidades
-- Crear publicaciones con o sin imagen.
-- Ver el detalle de las publicaciones.
-- Editar publicaciones existentes.
-- Eliminar publicaciones con confirmación.
-- Subir y mostrar imágenes.
 
-### Tecnologías utilizadas
-Python, Django, HTML, CSS, SQLite y Pillow.
+- Registro de nuevos usuarios.
+- Inicio y cierre de sesión.
+- Perfil de usuario con biografía y avatar.
+- Edición de biografía, página web y foto de perfil.
+- Protección de las publicaciones mediante login_required.
+- Menú que cambia según si el usuario inició sesión.
 
-### Formularios
-Utilicé ModelForm de Django para crear y editar publicaciones.
+### Modelo Perfil
+
+Creé una aplicación llamada accounts.
+
+El modelo Perfil está relacionado con User mediante OneToOneField.
+
+Cada usuario tiene un único perfil con biografía, enlace web y avatar.
+
+El perfil se crea al registrar un usuario.
+
+### Seguridad
+
+Solamente los usuarios autenticados pueden crear, editar y eliminar publicaciones.
+
+Los visitantes pueden ver el listado y el detalle de los posts.
 
 ### Imágenes
-Configuré MEDIA_URL y MEDIA_ROOT para guardar las imágenes en media/posts/.
+
+Los avatares se guardan en media/avatares/.
+
+Para subir imágenes se utiliza request.FILES.
 
 ### Cómo ejecutar el proyecto
-1. Instalar las dependencias: `python -m pip install -r requirements.txt`
-2. Aplicar las migraciones: `python manage.py migrate`
-3. Iniciar el servidor: `python manage.py runserver`
-4. Abrir http://127.0.0.1:8000/
+
+1. Instalar las dependencias:
+   python -m pip install -r requirements.txt
+
+2. Aplicar las migraciones:
+   python manage.py migrate
+
+3. Iniciar el servidor:
+   python manage.py runserver
+
+4. Abrir el blog:
+   http://127.0.0.1:8000/
+
 
 # Preentrega 7 - Blog Django
 

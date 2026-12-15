@@ -1,0 +1,23 @@
+
+{% extends 'posts/base.html' %}
+
+{% block content %}
+
+<h2>Iniciar sesión</h2>
+
+<p>Ingresá a tu cuenta de Blog de Paz.</p>
+
+<form method="POST">
+    {% csrf_token %}
+
+    {{ form.as_p }}
+
+    <button type="submit">Ingresar</button>
+</form>
+
+<p>
+    ¿Todavía no tenés una cuenta?
+    <a href="{% url 'registro' %}">Registrate acá</a>
+</p>
+
+{% endblock %}
